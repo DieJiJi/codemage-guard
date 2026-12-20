@@ -1,5 +1,9 @@
 # codemage-guard
 
+<!-- license-switch:badge:start -->
+![License: MITNC-1.0](https://img.shields.io/badge/License-MITNC--1.0-black.svg)
+<!-- license-switch:badge:end -->
+
 独立插件代码审查层：基于纯 Python 标准库（零第三方依赖，Python >= 3.11），为插件提供**静态 AST 扫描门禁**、**子进程审计钩子烟雾测试**以及**事务化安装与自动回滚**能力。
 
 ## 定位说明
